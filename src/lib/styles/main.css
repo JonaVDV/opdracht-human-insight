@@ -1,0 +1,17 @@
+.flex-group {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  vertical-align: middle;
+  /* width: min-content; */
+}
+
+ul[role="list"] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.flow > * + * {
+  margin-bottom: 1.5rem;
+}
